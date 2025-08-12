@@ -1,1 +1,14 @@
 Maria Cardina
+git status - verifica 
+git add documento.txt - salva
+git rm --cached - remove
+mkdir - cria pasta 
+git commit -m "Meu primeiro commit" - é o comando para o commitcls
+//salvar nome e email
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+git config --global --list - verificar as variáveis 
+git log - todas as informações do commit
+git log --oneline - mostra so na linha
+git remote add origin https://github.com/The0ssi/aulaGit.git
